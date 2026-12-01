@@ -1,0 +1,33 @@
+{
+  "name": "cloudflare-ops-skills",
+  "description": "Agent Skills for Cloudflare operations: DNS zone audits, rule expression linting and safe HTML cache rules.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "plugins": [
+    {
+      "name": "cloudflare-ops-skills",
+      "source": "./",
+      "description": "Agent Skills for running sites behind Cloudflare: audit DNS zone exports for migration leftovers, takeover risks and SPF/DMARC gaps; lint Rules language expressions for WAF, redirect and cache rules; and review HTML cache rules so logged-in pages and carts are never cached.",
+      "category": "devops",
+      "tags": [
+        "cloudflare",
+        "dns",
+        "waf",
+        "cache",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "wordpress",
+        "devops",
+        "security"
+      ],
+      "skills": [
+        "./skills/cf-dns-zone-audit",
+        "./skills/cf-rule-expression-lint",
+        "./skills/cf-cache-rule-review"
+      ]
+    }
+  ]
+}

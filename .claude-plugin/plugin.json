@@ -1,0 +1,25 @@
+{
+  "name": "cloudflare-ops-skills",
+  "displayName": "Cloudflare Ops Skills",
+  "version": "0.1.0",
+  "description": "Agent Skills for running sites behind Cloudflare: audit DNS zone exports for migration leftovers, takeover risks and SPF/DMARC gaps; lint Rules language expressions for WAF, redirect and cache rules; and review HTML cache rules so logged-in pages and carts are never cached.",
+  "author": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "homepage": "https://github.com/saizul/cloudflare-ops-skills",
+  "repository": "https://github.com/saizul/cloudflare-ops-skills",
+  "license": "MIT",
+  "keywords": [
+    "cloudflare",
+    "dns",
+    "waf",
+    "cache",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "wordpress",
+    "devops",
+    "security"
+  ]
+}
